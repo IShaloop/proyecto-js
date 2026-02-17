@@ -1,5 +1,5 @@
 const fn = () => {
-    const miString = "soy un String"
+    const miString = "soy un String!"
     let b = miString + "muy feliz"
     console.log(b)
 }
